@@ -1,0 +1,8 @@
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+bdm-script-spl-build-debian-package.sh
+bdm_build-debian-package.log
+debian/apt-keyrings-droidian-vayu-lts.substvars
+debian/apt-keyrings-droidian-vayu-lts/
+out-apt-keyrings-droidian-vayu-lts/
