@@ -1,0 +1,14 @@
+Source: apt-keyrings-droidian-vayu-lts
+Maintainer: berbascum <berbascum@ticv.cat>
+Section: misc
+Priority: optional
+Build-Depends: debhelper (>= 10),
+               debhelper-compat (= 13),
+Standards-Version: 4.5.0.3
+
+Package: apt-keyrings-droidian-vayu-lts
+Architecture: all
+Pre-Depends: apt,
+Depends: ${misc:Depends},
+         ca-certificates,
+Description: APT keyrings for the Droidian Unofficial Xiaomi POCO X3 Pro (vayu) - LTS port
